@@ -1,0 +1,5 @@
+{
+  "name": "Analizador de Originalidad",
+  "description": "Herramienta avanzada para detección de similitud académica, búsqueda de plagio en web y reescritura de textos con IA.",
+  "requestFramePermissions": []
+}
